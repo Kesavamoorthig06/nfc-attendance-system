@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Build outputs
+backend/data/
+dashboard/dist/
+android-nfc-app/app/build/
+android-nfc-app/.gradle/
+android-nfc-app/build/
+android-nfc-app/local.properties
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment
+.env
+.env.local

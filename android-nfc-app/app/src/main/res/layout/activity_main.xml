@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#1a1a1a">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="📋 NFC Attendance"
+        android:textSize="32sp"
+        android:textColor="#ffffff"
+        android:textStyle="bold"
+        android:layout_marginBottom="32dp" />
+
+    <TextView
+        android:id="@+id/statusText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Initializing..."
+        android:textSize="20sp"
+        android:textColor="#4CAF50"
+        android:textAlignment="center"
+        android:layout_marginBottom="24dp" />
+
+    <View
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:background="@drawable/nfc_icon"
+        android:layout_marginBottom="32dp" />
+
+    <TextView
+        android:id="@+id/lastTagText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="No tags scanned yet"
+        android:textSize="16sp"
+        android:textColor="#cccccc"
+        android:textAlignment="center"
+        android:padding="16dp"
+        android:background="#2a2a2a"
+        android:layout_marginTop="16dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Keep this app running in the background"
+        android:textSize="14sp"
+        android:textColor="#888888"
+        android:layout_marginTop="32dp"
+        android:textAlignment="center" />
+</LinearLayout>
